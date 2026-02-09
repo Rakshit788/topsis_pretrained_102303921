@@ -94,9 +94,12 @@ Given several pre-trained models for text generation, each evaluated on multiple
 ---
 
 ## Visualizations Included
-The notebook generates the following charts:
+The notebook generates the following charts, which are also saved as `i1.png` and `image.png`:
 - **Bar Chart:** TOPSIS scores for each model.
 - **Bar Chart:** Inference time for each model.
+
+![TOPSIS Scores](i1.png)
+![Inference Time](image.png)
 
 ---
 
